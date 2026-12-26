@@ -18,8 +18,6 @@ export function AcademyHeader({
 
   const navItems = [
     { href: '#programs', label: t.nav.programs },
-    { href: '#hallmark', label: t.nav.hallmark },
-    { href: '#timings', label: t.nav.timings },
     { href: '#location', label: t.nav.location },
     { href: '#admissions', label: t.nav.admissions },
   ];

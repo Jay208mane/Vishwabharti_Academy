@@ -268,7 +268,7 @@ export const ACADEMY_CONFIG = {
         photoAlt: 'Students seated in classroom at Vishwabharati Academy, Korochi',
       },
       hallmark: {
-        sectionTitle: 'The Vishwabharati Hallmark',
+        sectionTitle: 'Why Us',
         sectionSubtitle:
           'Structured daily schedules, transparent parent communication, and accessible campus guidance in Korochi.',
         scheduleCard: {
@@ -542,7 +542,7 @@ export const ACADEMY_CONFIG = {
         photoAlt: 'विश्वभारती एकेडमी, कोरोची के क्लासरूम में अध्ययनरत विद्यार्थी',
       },
       hallmark: {
-        sectionTitle: 'विश्वभारती की पहचान',
+        sectionTitle: 'हमें क्यों चुनें',
         sectionSubtitle:
           'अनुशासित दैनिक समय सारणी, अभिभावकों के साथ पारदर्शी संवाद और कोरोची में सुलभ मार्गदर्शन।',
         scheduleCard: {
@@ -816,7 +816,7 @@ export const ACADEMY_CONFIG = {
         photoAlt: 'विश्वभारती अकॅडमी, कोरोची येथील वर्गखोलीत अभ्यास करणारे विद्यार्थी',
       },
       hallmark: {
-        sectionTitle: 'विश्वभारतीची ओळख',
+        sectionTitle: 'आम्हीच का?',
         sectionSubtitle:
           'नियोजनबद्ध दैनंदिन वेळापत्रक, पालकांशी पारदर्शक संवाद आणि कोरोचीमध्ये सहज उपलब्ध मार्गदर्शन.',
         scheduleCard: {

@@ -73,7 +73,7 @@ export function HallmarkBentoGrid({ t, onNotifyToast }: HallmarkBentoGridProps) 
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
-          <h2 className="font-editorial text-2xl font-bold tracking-tight text-[#1E293B] sm:text-3xl">
+          <h2 className="font-editorial text-3xl font-bold tracking-tight text-[#1E293B] sm:text-4xl">
             {t.hallmark.sectionTitle}
           </h2>
           <p className="mt-2.5 text-sm leading-relaxed text-[#475569] sm:text-base">
@@ -139,11 +139,6 @@ export function HallmarkBentoGrid({ t, onNotifyToast }: HallmarkBentoGridProps) 
                     >
                       <td className="py-2 pr-2 pl-2 rounded-l">
                         <span>{t.hallmark.scheduleCard.days[dayKey]}</span>
-                        {isToday && (
-                          <span className="ml-1.5 text-[11px] font-semibold text-[#9A3412]">
-                            ({t.hallmark.scheduleCard.todayTag})
-                          </span>
-                        )}
                       </td>
                       <td className="py-2 pr-2 text-right tabular-nums whitespace-nowrap rounded-r">
                         {hours}
