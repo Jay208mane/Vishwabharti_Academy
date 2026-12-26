@@ -1,0 +1,6 @@
+{
+  "name": "Vishwabharati Academy",
+  "description": "Vishwabharati Academy in Korochi, Maharashtra — Foundation (5th–10th), 11th & 12th HSC Science, and JEE, NEET & MHT-CET coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
